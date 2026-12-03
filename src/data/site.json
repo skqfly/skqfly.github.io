@@ -188,6 +188,22 @@
   "talksPageContent" : {
     "entries" : [
       {
+        "date" : "2026-12-03",
+        "description" : "终于轮到我了😁，日区Google AI Pro我来了 #日常",
+        "id" : "qiye-fa1e5014-6703-46d1-b4bc-5840f13d2987",
+        "images" : [
+          {
+            "alt" : "说说照片",
+            "height" : 586,
+            "preview" : "/talks/qiye-fa1e5014-6703-46d1-b4bc-5840f13d2987/f320c288-cc6b-49b8-bf2f-af689df70cc6.jpg",
+            "previewLarge" : "/talks/qiye-fa1e5014-6703-46d1-b4bc-5840f13d2987/f320c288-cc6b-49b8-bf2f-af689df70cc6.jpg",
+            "src" : "/talks/qiye-fa1e5014-6703-46d1-b4bc-5840f13d2987/f320c288-cc6b-49b8-bf2f-af689df70cc6.jpg",
+            "width" : 787
+          }
+        ],
+        "title" : ""
+      },
+      {
         "date" : "2026-12-02",
         "description" : "开学以来第一次尝试走出舒适圈，走出寝室。真到了工位浑身难受，还困的要死！🫪",
         "id" : "qiye-e252a9ac-cc27-40d0-b1cd-c5932a706d60",
