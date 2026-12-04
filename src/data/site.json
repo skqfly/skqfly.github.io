@@ -188,6 +188,46 @@
   "talksPageContent" : {
     "entries" : [
       {
+        "date" : "2026-12-04",
+        "description" : "这个拼豆真的给我累疯了，看起来简单，真正实操起来真的难，这一个拼了一个半点。但是感觉还挺有意义的🤓",
+        "id" : "qiye-2747fdba-73c8-40ec-bc56-f681dfe2ff05",
+        "images" : [
+          {
+            "alt" : "说说照片",
+            "height" : 1536,
+            "preview" : "/talks/qiye-2747fdba-73c8-40ec-bc56-f681dfe2ff05/a86e1030-0fbc-47e4-a7f5-7a8af9607328.jpg",
+            "previewLarge" : "/talks/qiye-2747fdba-73c8-40ec-bc56-f681dfe2ff05/a86e1030-0fbc-47e4-a7f5-7a8af9607328.jpg",
+            "src" : "/talks/qiye-2747fdba-73c8-40ec-bc56-f681dfe2ff05/a86e1030-0fbc-47e4-a7f5-7a8af9607328.jpg",
+            "width" : 2048
+          },
+          {
+            "alt" : "说说照片",
+            "height" : 1536,
+            "preview" : "/talks/qiye-2747fdba-73c8-40ec-bc56-f681dfe2ff05/2bb77cf9-fe08-4507-be27-da280377a0c9.jpg",
+            "previewLarge" : "/talks/qiye-2747fdba-73c8-40ec-bc56-f681dfe2ff05/2bb77cf9-fe08-4507-be27-da280377a0c9.jpg",
+            "src" : "/talks/qiye-2747fdba-73c8-40ec-bc56-f681dfe2ff05/2bb77cf9-fe08-4507-be27-da280377a0c9.jpg",
+            "width" : 2048
+          },
+          {
+            "alt" : "说说照片",
+            "height" : 2048,
+            "preview" : "/talks/qiye-2747fdba-73c8-40ec-bc56-f681dfe2ff05/95286545-c689-411c-915e-2c812bb7168e.jpg",
+            "previewLarge" : "/talks/qiye-2747fdba-73c8-40ec-bc56-f681dfe2ff05/95286545-c689-411c-915e-2c812bb7168e.jpg",
+            "src" : "/talks/qiye-2747fdba-73c8-40ec-bc56-f681dfe2ff05/95286545-c689-411c-915e-2c812bb7168e.jpg",
+            "width" : 1536
+          },
+          {
+            "alt" : "说说照片",
+            "height" : 2048,
+            "preview" : "/talks/qiye-2747fdba-73c8-40ec-bc56-f681dfe2ff05/22f4c987-d8e5-4b06-9cc2-6d6b986a585b.jpg",
+            "previewLarge" : "/talks/qiye-2747fdba-73c8-40ec-bc56-f681dfe2ff05/22f4c987-d8e5-4b06-9cc2-6d6b986a585b.jpg",
+            "src" : "/talks/qiye-2747fdba-73c8-40ec-bc56-f681dfe2ff05/22f4c987-d8e5-4b06-9cc2-6d6b986a585b.jpg",
+            "width" : 1536
+          }
+        ],
+        "title" : ""
+      },
+      {
         "date" : "2026-12-03",
         "description" : "终于轮到我了😁，日区Google AI Pro我来了 #日常",
         "id" : "qiye-fa1e5014-6703-46d1-b4bc-5840f13d2987",
