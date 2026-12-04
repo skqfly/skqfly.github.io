@@ -188,22 +188,6 @@
   "talksPageContent" : {
     "entries" : [
       {
-        "date" : "2026-12-05",
-        "description" : "测试照片",
-        "id" : "qiye-7b50007c-35ab-421e-9587-bdfb44581942",
-        "images" : [
-          {
-            "alt" : "说说照片",
-            "height" : 2048,
-            "preview" : "/talks/qiye-7b50007c-35ab-421e-9587-bdfb44581942/2f21fad5-307c-472e-bdcd-9863b4efc9c9.jpg",
-            "previewLarge" : "/talks/qiye-7b50007c-35ab-421e-9587-bdfb44581942/2f21fad5-307c-472e-bdcd-9863b4efc9c9.jpg",
-            "src" : "/talks/qiye-7b50007c-35ab-421e-9587-bdfb44581942/2f21fad5-307c-472e-bdcd-9863b4efc9c9.jpg",
-            "width" : 1536
-          }
-        ],
-        "title" : ""
-      },
-      {
         "date" : "2026-12-04",
         "description" : "这个拼豆真的给我累疯了，看起来简单，真正实操起来真的难，这一个拼了一个半点。但是感觉还挺有意义的🤓",
         "id" : "qiye-2747fdba-73c8-40ec-bc56-f681dfe2ff05",
