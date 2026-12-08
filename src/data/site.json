@@ -188,6 +188,30 @@
   "talksPageContent" : {
     "entries" : [
       {
+        "date" : "2026-12-08",
+        "description" : "下雪了❄️",
+        "id" : "qiye-16d00412-4fed-4be2-af7b-6eebd8fca1ab",
+        "images" : [
+          {
+            "alt" : "说说照片",
+            "height" : 2048,
+            "preview" : "/talks/qiye-16d00412-4fed-4be2-af7b-6eebd8fca1ab/58480546-0a9d-4383-a295-fb92a10c1ed6.jpg",
+            "previewLarge" : "/talks/qiye-16d00412-4fed-4be2-af7b-6eebd8fca1ab/58480546-0a9d-4383-a295-fb92a10c1ed6.jpg",
+            "src" : "/talks/qiye-16d00412-4fed-4be2-af7b-6eebd8fca1ab/58480546-0a9d-4383-a295-fb92a10c1ed6.jpg",
+            "width" : 1536
+          },
+          {
+            "alt" : "说说照片",
+            "height" : 2048,
+            "preview" : "/talks/qiye-16d00412-4fed-4be2-af7b-6eebd8fca1ab/44212217-8665-454d-a089-0596858cad38.jpg",
+            "previewLarge" : "/talks/qiye-16d00412-4fed-4be2-af7b-6eebd8fca1ab/44212217-8665-454d-a089-0596858cad38.jpg",
+            "src" : "/talks/qiye-16d00412-4fed-4be2-af7b-6eebd8fca1ab/44212217-8665-454d-a089-0596858cad38.jpg",
+            "width" : 1536
+          }
+        ],
+        "title" : ""
+      },
+      {
         "date" : "2026-12-05",
         "description" : "淮南牛肉汤➕贴饼",
         "id" : "qiye-504deb34-ceaf-4553-998e-ab4126041902",
