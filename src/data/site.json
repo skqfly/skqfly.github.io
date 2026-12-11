@@ -188,6 +188,38 @@
   "talksPageContent" : {
     "entries" : [
       {
+        "date" : "2026-12-11",
+        "description" : "已经和ChatGPT共事那么多年了，也是见证了AI的时代，从3.5到如今的6.2。火锅鸡很好吃 #记录",
+        "id" : "qiye-223a2ce7-9a08-4439-943c-acf5d60e9508",
+        "images" : [
+          {
+            "alt" : "说说照片",
+            "height" : 2048,
+            "preview" : "/talks/qiye-223a2ce7-9a08-4439-943c-acf5d60e9508/12dceea4-00cc-4f4a-9a75-d77181e727d4.jpg",
+            "previewLarge" : "/talks/qiye-223a2ce7-9a08-4439-943c-acf5d60e9508/12dceea4-00cc-4f4a-9a75-d77181e727d4.jpg",
+            "src" : "/talks/qiye-223a2ce7-9a08-4439-943c-acf5d60e9508/12dceea4-00cc-4f4a-9a75-d77181e727d4.jpg",
+            "width" : 946
+          },
+          {
+            "alt" : "说说照片",
+            "height" : 1536,
+            "preview" : "/talks/qiye-223a2ce7-9a08-4439-943c-acf5d60e9508/a73ca3e2-bf3a-4c79-bd22-908dfe8754c7.jpg",
+            "previewLarge" : "/talks/qiye-223a2ce7-9a08-4439-943c-acf5d60e9508/a73ca3e2-bf3a-4c79-bd22-908dfe8754c7.jpg",
+            "src" : "/talks/qiye-223a2ce7-9a08-4439-943c-acf5d60e9508/a73ca3e2-bf3a-4c79-bd22-908dfe8754c7.jpg",
+            "width" : 2048
+          },
+          {
+            "alt" : "说说照片",
+            "height" : 1536,
+            "preview" : "/talks/qiye-223a2ce7-9a08-4439-943c-acf5d60e9508/9babb71d-3bd0-40b6-b50c-c91d18bb3a92.jpg",
+            "previewLarge" : "/talks/qiye-223a2ce7-9a08-4439-943c-acf5d60e9508/9babb71d-3bd0-40b6-b50c-c91d18bb3a92.jpg",
+            "src" : "/talks/qiye-223a2ce7-9a08-4439-943c-acf5d60e9508/9babb71d-3bd0-40b6-b50c-c91d18bb3a92.jpg",
+            "width" : 2048
+          }
+        ],
+        "title" : ""
+      },
+      {
         "date" : "2026-12-08",
         "description" : "下雪了❄️",
         "id" : "qiye-16d00412-4fed-4be2-af7b-6eebd8fca1ab",
